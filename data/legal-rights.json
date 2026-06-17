@@ -1,0 +1,370 @@
+[
+  {
+    "id": "domestic-violence",
+    "title": "Domestic Violence",
+    "icon": "fa-house-chimney-crack",
+    "color": "#EF4444",
+    "overview": "The Protection of Women from Domestic Violence Act, 2005 provides comprehensive protection to women from all forms of domestic violence — physical, emotional, verbal, sexual, and economic abuse. This landmark legislation recognizes that domestic violence is not just physical assault but includes any conduct that harms, injures, or endangers the health, safety, or well-being of a woman.",
+    "rights": [
+      "Right to reside in the shared household regardless of ownership",
+      "Right to obtain protection orders against the abuser",
+      "Right to monetary relief covering expenses, losses, and maintenance",
+      "Right to obtain custody orders for children",
+      "Right to compensation for injuries including mental torture and emotional distress",
+      "Right to free legal aid and counseling services",
+      "Right to file a complaint without a lawyer at any time"
+    ],
+    "howToReport": [
+      {
+        "step": 1,
+        "title": "Contact Protection Officer",
+        "description": "Approach the Protection Officer appointed under the DV Act in your district. They are available at the District Magistrate's office."
+      },
+      {
+        "step": 2,
+        "title": "File a Domestic Incident Report (DIR)",
+        "description": "The Protection Officer or a Service Provider will help you fill out the DIR documenting all incidents of violence."
+      },
+      {
+        "step": 3,
+        "title": "Apply to Magistrate Court",
+        "description": "File an application before the Judicial Magistrate First Class. You can seek protection order, residence order, monetary relief, or custody order."
+      },
+      {
+        "step": 4,
+        "title": "Obtain Court Orders",
+        "description": "The court must dispose of the application within 60 days. Breach of protection order is a cognizable and non-bailable offence."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who can file a complaint under the DV Act?",
+        "answer": "Any woman who is or has been in a domestic relationship with the respondent — including wife, mother, sister, or live-in partner. A complaint can also be filed by any person on behalf of the aggrieved woman."
+      },
+      {
+        "question": "Is domestic violence only physical abuse?",
+        "answer": "No. The DV Act covers physical, sexual, verbal, emotional, and economic abuse. Threats, insults, humiliation, and controlling finances are all recognized forms of domestic violence."
+      },
+      {
+        "question": "Can I stay in the shared household after filing a complaint?",
+        "answer": "Yes. The law grants you the right to reside in the shared household. The court can pass a residence order preventing the abuser from dispossessing you."
+      },
+      {
+        "question": "Is legal aid available?",
+        "answer": "Yes. Under the Legal Services Authorities Act, women victims of domestic violence are entitled to free legal aid regardless of income."
+      }
+    ]
+  },
+  {
+    "id": "workplace-harassment",
+    "title": "Workplace Harassment",
+    "icon": "fa-building-shield",
+    "color": "#F59E0B",
+    "overview": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act) mandates every employer to ensure a safe working environment. It covers all women — permanent, temporary, contractual, or visiting — and applies to both organized and unorganized sectors.",
+    "rights": [
+      "Right to a safe and harassment-free workplace",
+      "Right to file a complaint with the Internal Complaints Committee (ICC)",
+      "Right to confidentiality throughout the inquiry process",
+      "Right to interim relief such as transfer or leave during inquiry",
+      "Right to receive compensation determined by the ICC",
+      "Right against retaliation or victimization for filing a complaint",
+      "Right to legal recourse if the employer fails to constitute an ICC"
+    ],
+    "howToReport": [
+      {
+        "step": 1,
+        "title": "Document the Incident",
+        "description": "Keep a detailed record of incidents — dates, times, locations, witnesses, screenshots, and any evidence."
+      },
+      {
+        "step": 2,
+        "title": "File Written Complaint with ICC",
+        "description": "Submit a written complaint to the Internal Complaints Committee within 3 months of the incident (extendable to 6 months)."
+      },
+      {
+        "step": 3,
+        "title": "ICC Conducts Inquiry",
+        "description": "The ICC must complete the inquiry within 90 days. Both parties are heard and evidence is examined."
+      },
+      {
+        "step": 4,
+        "title": "Action & Appeal",
+        "description": "ICC submits recommendations to the employer within 10 days. Either party can appeal in court within 90 days."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What qualifies as workplace sexual harassment?",
+        "answer": "Physical contact, sexual demands, sexually colored remarks, showing pornography, and any unwelcome physical, verbal, or non-verbal conduct of a sexual nature."
+      },
+      {
+        "question": "Is the POSH Act applicable to small companies?",
+        "answer": "Yes. Organizations with fewer than 10 employees must refer complaints to the Local Complaints Committee (LCC) constituted at the district level."
+      },
+      {
+        "question": "Can I file a complaint if I am a freelancer or intern?",
+        "answer": "Yes. The Act covers all women who visit a workplace including clients, interns, apprentices, and domestic workers."
+      },
+      {
+        "question": "What if my employer doesn't have an ICC?",
+        "answer": "It is a legal violation. You can file a complaint with the Local Complaints Committee (LCC) and also report the employer's non-compliance to the District Officer."
+      }
+    ]
+  },
+  {
+    "id": "cyber-crime",
+    "title": "Cyber Crime Against Women",
+    "icon": "fa-user-shield",
+    "color": "#3B82F6",
+    "overview": "Cyber crimes against women include cyberstalking, morphing images, non-consensual sharing of intimate images, online harassment, sextortion, and identity theft. The Information Technology Act, 2000 along with the Indian Penal Code provides legal protection against these crimes.",
+    "rights": [
+      "Right to file a cyber crime complaint online at cybercrime.gov.in",
+      "Right to have obscene/offensive content removed from platforms",
+      "Right to anonymity and privacy during investigation",
+      "Right to seek compensation for damages caused by cyber crimes",
+      "Right to preservation of electronic evidence by service providers",
+      "Right to approach courts for blocking/removal of content"
+    ],
+    "howToReport": [
+      {
+        "step": 1,
+        "title": "Preserve Evidence",
+        "description": "Take screenshots, save URLs, record usernames, and keep copies of all abusive messages and content. Do not delete anything."
+      },
+      {
+        "step": 2,
+        "title": "Report Online",
+        "description": "File a complaint at cybercrime.gov.in or call the Cyber Crime Helpline 1930. You can also visit the nearest cyber cell."
+      },
+      {
+        "step": 3,
+        "title": "File an FIR",
+        "description": "If the online complaint doesn't resolve the issue, file an FIR at the nearest police station under relevant sections of the IT Act and IPC."
+      },
+      {
+        "step": 4,
+        "title": "Platform Reporting",
+        "description": "Simultaneously report the abuser on the social media platform and request content removal."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I report anonymously?",
+        "answer": "Yes. The cybercrime.gov.in portal allows anonymous reporting for certain categories of crimes. Your identity is protected during investigation."
+      },
+      {
+        "question": "What if the abuser is anonymous?",
+        "answer": "Law enforcement can trace anonymous accounts through IP addresses and digital footprints. Technology companies are legally required to cooperate with investigations."
+      },
+      {
+        "question": "What punishment does the abuser face?",
+        "answer": "Depending on the offense, penalties range from 2-7 years imprisonment and fines up to ₹5-10 lakhs under various sections of the IT Act and IPC."
+      }
+    ]
+  },
+  {
+    "id": "sexual-harassment",
+    "title": "Sexual Harassment",
+    "icon": "fa-hand",
+    "color": "#EC4899",
+    "overview": "Sexual harassment is a criminal offense in India under Section 354A of the Indian Penal Code. It includes unwelcome physical contact, demands for sexual favors, making sexually colored remarks, forcibly showing pornography, and any other unwelcome physical, verbal, or non-verbal conduct of a sexual nature.",
+    "rights": [
+      "Right to file a zero FIR at any police station regardless of jurisdiction",
+      "Right to have a woman officer record your statement",
+      "Right to medical examination at any hospital (public or private)",
+      "Right to free legal aid",
+      "Right to not have your identity disclosed in any media",
+      "Right to record statement at a place of your choice",
+      "Right to have your statement recorded by a Judicial Magistrate under Section 164 CrPC"
+    ],
+    "howToReport": [
+      {
+        "step": 1,
+        "title": "Call for Help",
+        "description": "Dial 112 (Emergency) or 181 (Women Helpline) for immediate assistance. If at workplace, approach the ICC."
+      },
+      {
+        "step": 2,
+        "title": "File an FIR",
+        "description": "Go to the nearest police station. Police are legally bound to register your FIR. A woman officer must record your statement."
+      },
+      {
+        "step": 3,
+        "title": "Medical Examination",
+        "description": "Get a medical examination done within 72 hours for evidence collection. This is free at any government hospital."
+      },
+      {
+        "step": 4,
+        "title": "Legal Proceedings",
+        "description": "The case will be investigated and tried in a special fast-track court. You are entitled to free legal representation."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can police refuse to register my FIR?",
+        "answer": "No. It is illegal for police to refuse to register an FIR for sexual harassment. If refused, you can send the complaint by post to the SP/Commissioner or file online."
+      },
+      {
+        "question": "What is the time limit for filing a complaint?",
+        "answer": "There is no time limit for filing an FIR for sexual harassment. You can report at any time. For workplace complaints under POSH Act, the limit is 3-6 months."
+      },
+      {
+        "question": "Will my identity be protected?",
+        "answer": "Yes. Section 228A IPC makes it a punishable offense to disclose the identity of sexual harassment/assault victims in media."
+      }
+    ]
+  },
+  {
+    "id": "dowry-laws",
+    "title": "Dowry Laws",
+    "icon": "fa-scale-balanced",
+    "color": "#10B981",
+    "overview": "The Dowry Prohibition Act, 1961 makes giving and taking of dowry a punishable offense with imprisonment up to 5 years and fine up to ₹15,000 or the amount of dowry, whichever is more. Section 498A IPC further protects married women from cruelty related to dowry demands.",
+    "rights": [
+      "Right to refuse dowry demand at any stage — before, during, or after marriage",
+      "Right to file a complaint if dowry is demanded or given",
+      "Right to claim back dowry given under coercion",
+      "Right to file complaint even by relatives or witnesses",
+      "Right to maintenance and support if driven out for dowry",
+      "Right to seek protection from dowry-related harassment"
+    ],
+    "howToReport": [
+      {
+        "step": 1,
+        "title": "Document Demands",
+        "description": "Keep records of all dowry demands — messages, recordings, witness statements, receipts of items given."
+      },
+      {
+        "step": 2,
+        "title": "File a Complaint",
+        "description": "File an FIR at the police station or complaint with the Dowry Prohibition Officer in your district."
+      },
+      {
+        "step": 3,
+        "title": "Seek Protection",
+        "description": "Apply for a protection order under the DV Act if facing harassment. You can also seek maintenance."
+      },
+      {
+        "step": 4,
+        "title": "Legal Action",
+        "description": "The case is cognizable and non-bailable. Both the person demanding and accepting dowry can be prosecuted."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What qualifies as dowry?",
+        "answer": "Any property or valuable security given or agreed to be given directly or indirectly by the bride's family to the groom's family in connection with the marriage."
+      },
+      {
+        "question": "Are gifts considered dowry?",
+        "answer": "Voluntary gifts without any demand are not dowry. However, gifts must be listed and documented. Customary gifts given without demand are legally permitted."
+      },
+      {
+        "question": "Can the groom's family also be punished?",
+        "answer": "Yes. Both the person demanding dowry and anyone abetting the demand are punishable under the Act."
+      }
+    ]
+  },
+  {
+    "id": "property-rights",
+    "title": "Property Rights",
+    "icon": "fa-house-lock",
+    "color": "#8B5CF6",
+    "overview": "The Hindu Succession (Amendment) Act, 2005 gives daughters equal coparcenary rights in ancestral property, at par with sons. Muslim women have property rights under Muslim Personal Law, and Christian and Parsi women under the Indian Succession Act, 1925.",
+    "rights": [
+      "Equal right to ancestral property as coparcener (for Hindu women since 2005)",
+      "Right to inherit self-acquired property of parents",
+      "Right to property of deceased husband",
+      "Right to claim share through legal partition",
+      "Right to reside in the matrimonial home",
+      "Right to maintenance from husband's estate"
+    ],
+    "howToReport": [
+      {
+        "step": 1,
+        "title": "Know Your Share",
+        "description": "Consult a legal expert to understand your share based on applicable personal law and family structure."
+      },
+      {
+        "step": 2,
+        "title": "Send Legal Notice",
+        "description": "If your rights are being denied, send a legal notice through a lawyer demanding your rightful share."
+      },
+      {
+        "step": 3,
+        "title": "File a Civil Suit",
+        "description": "File a partition suit in Civil Court if negotiation fails. The court will determine and allocate your share."
+      },
+      {
+        "step": 4,
+        "title": "Execute the Decree",
+        "description": "Once the court passes a decree, get it executed to legally transfer the property to your name."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a married daughter have right to father's property?",
+        "answer": "Yes. After the 2005 amendment, married and unmarried Hindu daughters have equal coparcenary rights in ancestral property, same as sons."
+      },
+      {
+        "question": "Can a woman be denied her share of property?",
+        "answer": "No. Any denial can be challenged in court. The law protects women's right to inherit and own property."
+      },
+      {
+        "question": "Does a wife have right to husband's property?",
+        "answer": "A wife does not have automatic right to husband's self-acquired property during his lifetime, but she has right to maintenance and inheritance upon his death."
+      }
+    ]
+  },
+  {
+    "id": "child-marriage",
+    "title": "Child Marriage Laws",
+    "icon": "fa-child-dress",
+    "color": "#F97316",
+    "overview": "The Prohibition of Child Marriage Act, 2006 declares child marriages — involving girls below 18 and boys below 21 — as voidable. It prescribes strict punishment for those who perform, promote, or permit child marriages. The Act empowers Child Marriage Prohibition Officers to prevent and prosecute child marriages.",
+    "rights": [
+      "Right to annul a child marriage within 2 years of attaining majority",
+      "Right to maintenance and residence until remarriage after annulment",
+      "Right to custody of children born from child marriage",
+      "Right to seek injunction to prevent a child marriage from taking place",
+      "Right to protection and rehabilitation",
+      "Right to education and development free from forced marriage"
+    ],
+    "howToReport": [
+      {
+        "step": 1,
+        "title": "Contact CMPO",
+        "description": "Report to the Child Marriage Prohibition Officer (CMPO) in your district — usually the District Collector or designated officer."
+      },
+      {
+        "step": 2,
+        "title": "Call Childline",
+        "description": "Call 1098 (Childline) for immediate intervention. They can arrange rescue and protection."
+      },
+      {
+        "step": 3,
+        "title": "File an FIR",
+        "description": "File a complaint at the nearest police station. Child marriage is a cognizable and non-bailable offense."
+      },
+      {
+        "step": 4,
+        "title": "Court Intervention",
+        "description": "The court can issue an injunction to prevent the marriage and order protection and rehabilitation of the child."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is child marriage a criminal offense?",
+        "answer": "Yes. Adults who marry children, parents who promote it, and priests who perform it can face up to 2 years imprisonment and ₹1 lakh fine."
+      },
+      {
+        "question": "Can a child marriage be annulled?",
+        "answer": "Yes. The child (girl) can seek annulment within 2 years of attaining 18. During this period, she is entitled to maintenance from the husband."
+      },
+      {
+        "question": "Who can report a child marriage?",
+        "answer": "Anyone — neighbors, teachers, relatives, or the child themselves. The complaint can be made to police, Childline, CMPO, or District Magistrate."
+      }
+    ]
+  }
+]

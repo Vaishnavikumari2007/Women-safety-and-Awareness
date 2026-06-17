@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Emergency contacts for women safety — Police, Women Helpline, Ambulance, Cyber Crime, and more. Click to call or copy numbers.">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1><i class="fa-solid fa-phone-volume" style="color: var(--accent);"></i> Emergency Contacts</h1>
+      <p>Important helpline numbers for immediate assistance. Tap to call directly or copy the number.</p>
+    </div>
+  </section>
+
+  <!-- Contacts Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Search Bar -->
+      <div class="search-bar reveal" id="contact-search-wrapper">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="contact-search" placeholder="Search contacts by name or category...">
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal" id="contact-filters">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="police">Police</button>
+        <button class="filter-tab" data-filter="helpline">Helplines</button>
+        <button class="filter-tab" data-filter="medical">Medical</button>
+        <button class="filter-tab" data-filter="cyber">Cyber Crime</button>
+        <button class="filter-tab" data-filter="child">Child</button>
+        <button class="filter-tab" data-filter="disaster">Disaster</button>
+      </div>
+
+      <!-- Contacts Grid -->
+      <div class="grid grid-3" id="contacts-grid">
+        <% contacts.forEach(function(contact) { %>
+        <div class="card contact-card reveal" data-category="<%= contact.category %>" data-name="<%= contact.name.toLowerCase() %>" id="contact-<%= contact.id %>">
+          <div class="contact-icon" style="background: rgba(124,58,237,0.1); color: var(--primary-light);">
+            <i class="fa-solid <%= contact.icon %>"></i>
+          </div>
+          <h4><%= contact.name %></h4>
+          <div class="contact-number"><%= contact.number %></div>
+          <p class="contact-desc"><%= contact.description %></p>
+          <div class="contact-actions">
+            <a href="tel:<%= contact.number %>" class="btn btn-sm btn-danger" id="call-<%= contact.id %>">
+              <i class="fa-solid fa-phone"></i> Call
+            </a>
+            <button class="btn btn-sm btn-outline" onclick="copyToClipboard('<%= contact.number %>')" id="copy-<%= contact.id %>">
+              <i class="fa-regular fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+
+      <!-- No Results -->
+      <div class="no-results" id="no-results" style="display: none;">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <p>No contacts found matching your search.</p>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/sos-button') %>
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/contacts.js"></script>
+</body>
+</html>

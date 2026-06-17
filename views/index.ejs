@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SafeHer — Your one-stop women safety platform. Access emergency contacts, legal rights, nearby help centers, safety tips, and awareness resources.">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <!-- ═══ Hero Section ═══ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-layout" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <i class="fa-solid fa-circle"></i>
+            Empowering Women, Ensuring Safety
+          </div>
+          <h1>
+            Your Safety,<br>
+            <span class="gradient-text">Our Priority.</span>
+          </h1>
+          <p class="hero-description">
+            One platform with everything you need — emergency contacts, legal rights, nearby help centers, safety tips, and resources. Because every woman deserves to feel safe.
+          </p>
+          <div class="hero-actions">
+            <a href="/contacts" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-phone"></i> Emergency Contacts
+            </a>
+            <a href="/legal-rights" class="btn btn-outline btn-lg">
+              <i class="fa-solid fa-scale-balanced"></i> Know Your Rights
+            </a>
+          </div>
+        </div>
+        <div class="hero-image reveal" style="display: flex; justify-content: flex-end;">
+          <img src="/images/hero-img.png" alt="Women Empowerment Illustration" style="max-width: 100%; height: auto; border-radius: var(--radius-2xl); box-shadow: var(--shadow-glow); filter: drop-shadow(0 0 20px rgba(124, 58, 237, 0.4)); animation: float 6s ease-in-out infinite;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+    @media (max-width: 900px) {
+      .hero-layout { grid-template-columns: 1fr !important; gap: 2rem !important; text-align: center; }
+      .hero-actions { justify-content: center; }
+      .hero-image { justify-content: center !important; margin-top: 2rem; }
+    }
+  </style>
+  <!-- ═══ Stats Section ═══ -->
+  <section class="section" id="stats">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="card stat-card reveal">
+          <div class="stat-number" data-target="181">0</div>
+          <div class="stat-label">Women Helpline</div>
+        </div>
+        <div class="card stat-card reveal">
+          <div class="stat-number" data-target="7500">0</div>
+          <div class="stat-label">One Stop Centres</div>
+        </div>
+        <div class="card stat-card reveal">
+          <div class="stat-number" data-target="700">0</div>
+          <div class="stat-label">Women Help Desks</div>
+        </div>
+        <div class="card stat-card reveal">
+          <div class="stat-number" data-target="30">0</div>
+          <div class="stat-label">Legal Protections</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Quick Access Section ═══ -->
+  <section class="section" id="quick-access">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="accent-line"></div>
+        <h2>Quick Access</h2>
+        <p>Everything you need for your safety, just one click away.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <a href="/contacts" class="card quick-card reveal" id="qa-contacts">
+          <div class="card-icon" style="background: rgba(239,68,68,0.1); color: #EF4444;">
+            <i class="fa-solid fa-phone-volume"></i>
+          </div>
+          <div class="quick-card-content">
+            <h4>Emergency Contacts</h4>
+            <p>Police, helplines, ambulance, cyber crime — all numbers at your fingertips</p>
+          </div>
+        </a>
+
+        <a href="/help-centers" class="card quick-card reveal" id="qa-centers">
+          <div class="card-icon" style="background: rgba(59,130,246,0.1); color: #3B82F6;">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="quick-card-content">
+            <h4>Nearby Help Centers</h4>
+            <p>Find police stations, hospitals, NGOs, and women help centers near you</p>
+          </div>
+        </a>
+
+        <a href="/legal-rights" class="card quick-card reveal" id="qa-legal">
+          <div class="card-icon" style="background: rgba(124,58,237,0.1); color: #7C3AED;">
+            <i class="fa-solid fa-scale-balanced"></i>
+          </div>
+          <div class="quick-card-content">
+            <h4>Know Your Rights</h4>
+            <p>Learn about laws protecting you — domestic violence, harassment, property rights</p>
+          </div>
+        </a>
+
+        <a href="/safety-tips" class="card quick-card reveal" id="qa-tips">
+          <div class="card-icon" style="background: rgba(245,158,11,0.1); color: #F59E0B;">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <div class="quick-card-content">
+            <h4>Safety Tips</h4>
+            <p>Practical safety tips for home, travel, online, workplace, and public transport</p>
+          </div>
+        </a>
+
+        <a href="/resources" class="card quick-card reveal" id="qa-resources">
+          <div class="card-icon" style="background: rgba(16,185,129,0.1); color: #10B981;">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+          <div class="quick-card-content">
+            <h4>Awareness Resources</h4>
+            <p>Articles, videos, government schemes, and self-defense guides</p>
+          </div>
+        </a>
+
+        <div class="card quick-card reveal" id="qa-sos" style="border-color: rgba(239,68,68,0.3); cursor: pointer;" onclick="document.getElementById('sos-trigger').click()">
+          <div class="card-icon" style="background: rgba(239,68,68,0.1); color: #EF4444;">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <div class="quick-card-content">
+            <h4>Emergency SOS</h4>
+            <p>Instant access to emergency helplines — one tap to call for help</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ Latest Resources Section ═══ -->
+  <section class="section" id="latest-resources" style="background: var(--bg-surface);">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="accent-line"></div>
+        <h2>Latest Awareness Resources</h2>
+        <p>Stay informed with the latest articles, schemes, and safety guides.</p>
+      </div>
+
+      <div class="grid grid-3">
+        <% articles.forEach(function(article) { %>
+        <div class="card resource-card reveal">
+          <div class="resource-type <%= article.type %>">
+            <i class="fa-solid <%= article.type === 'article' ? 'fa-newspaper' : article.type === 'video' ? 'fa-play' : article.type === 'scheme' ? 'fa-landmark' : 'fa-file' %>"></i>
+            <%= article.type %>
+          </div>
+          <h4><%= article.title %></h4>
+          <p><%= article.description %></p>
+          <div class="resource-meta">
+            <span class="resource-date"><i class="fa-regular fa-calendar"></i> <%= new Date(article.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) %></span>
+            <a href="<%= article.link %>" class="btn btn-sm btn-outline" target="_blank">Read More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+
+      <div style="text-align: center; margin-top: var(--space-2xl);" class="reveal">
+        <a href="/resources" class="btn btn-primary">View All Resources <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/sos-button') %>
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

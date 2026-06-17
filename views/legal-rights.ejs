@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Know your legal rights — Domestic Violence, Workplace Harassment, Cyber Crime, Sexual Harassment, Dowry Laws, Property Rights, and Child Marriage Laws.">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1><i class="fa-solid fa-scale-balanced" style="color: var(--accent);"></i> Know Your Legal Rights</h1>
+      <p>Understanding your legal protections is the first step to empowerment. Learn about laws that protect you.</p>
+    </div>
+  </section>
+
+  <!-- Legal Rights Section -->
+  <section class="section">
+    <div class="container">
+      <div class="legal-layout">
+        <!-- Sidebar Navigation -->
+        <div class="legal-sidebar reveal">
+          <div class="legal-nav" id="legal-nav">
+            <% rights.forEach(function(right, index) { %>
+            <button class="legal-nav-item <%= index === 0 ? 'active' : '' %>" data-target="<%= right.id %>" id="nav-<%= right.id %>">
+              <i class="fa-solid <%= right.icon %>" style="color: <%= right.color %>"></i>
+              <span><%= right.title %></span>
+            </button>
+            <% }); %>
+          </div>
+        </div>
+
+        <!-- Content Area -->
+        <div class="legal-content" id="legal-content">
+          <% rights.forEach(function(right, index) { %>
+          <div class="legal-section" id="section-<%= right.id %>" style="display: <%= index === 0 ? 'block' : 'none' %>;">
+
+            <h2><i class="fa-solid <%= right.icon %>" style="color: <%= right.color %>"></i> <%= right.title %></h2>
+
+            <!-- Overview -->
+            <div class="legal-block">
+              <h4><i class="fa-solid fa-info-circle"></i> Overview</h4>
+              <p style="color: var(--text-secondary); line-height: 1.8;"><%= right.overview %></p>
+            </div>
+
+            <!-- Your Rights -->
+            <div class="legal-block">
+              <h4><i class="fa-solid fa-check-double"></i> Your Rights</h4>
+              <ul class="rights-list">
+                <% right.rights.forEach(function(r) { %>
+                <li><i class="fa-solid fa-circle-check"></i> <%= r %></li>
+                <% }); %>
+              </ul>
+            </div>
+
+            <!-- How to Report -->
+            <div class="legal-block">
+              <h4><i class="fa-solid fa-clipboard-list"></i> How to Report</h4>
+              <div class="steps">
+                <% right.howToReport.forEach(function(step) { %>
+                <div class="step">
+                  <div class="step-number"><%= step.step %></div>
+                  <div class="step-content">
+                    <h5><%= step.title %></h5>
+                    <p><%= step.description %></p>
+                  </div>
+                </div>
+                <% }); %>
+              </div>
+            </div>
+
+            <!-- FAQs -->
+            <div class="legal-block">
+              <h4><i class="fa-solid fa-circle-question"></i> Frequently Asked Questions</h4>
+              <div class="accordion">
+                <% right.faqs.forEach(function(faq, faqIndex) { %>
+                <div class="accordion-item" id="faq-<%= right.id %>-<%= faqIndex %>">
+                  <button class="accordion-header">
+                    <span><%= faq.question %></span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                  </button>
+                  <div class="accordion-body">
+                    <p><%= faq.answer %></p>
+                  </div>
+                </div>
+                <% }); %>
+              </div>
+            </div>
+
+          </div>
+          <% }); %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/sos-button') %>
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/legal-rights.js"></script>
+</body>
+</html>

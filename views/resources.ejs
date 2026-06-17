@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Women safety awareness resources — Articles, Videos, Posters, Government Schemes, and Self-Defense Guides.">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1><i class="fa-solid fa-book-open" style="color: var(--accent);"></i> Awareness Resources</h1>
+      <p>Empower yourself with knowledge — articles, videos, government schemes, and self-defense guides.</p>
+    </div>
+  </section>
+
+  <!-- Resources Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Search -->
+      <div class="search-bar reveal" id="resource-search-wrapper">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="resource-search" placeholder="Search resources...">
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal" id="resource-filters">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="article"><i class="fa-solid fa-newspaper"></i> Articles</button>
+        <button class="filter-tab" data-filter="video"><i class="fa-solid fa-play"></i> Videos</button>
+        <button class="filter-tab" data-filter="poster"><i class="fa-solid fa-image"></i> Posters</button>
+        <button class="filter-tab" data-filter="scheme"><i class="fa-solid fa-landmark"></i> Govt Schemes</button>
+        <button class="filter-tab" data-filter="self-defense"><i class="fa-solid fa-hand-fist"></i> Self-Defense</button>
+      </div>
+
+      <!-- Resources Grid -->
+      <div class="grid grid-3" id="resources-grid">
+        <% resources.forEach(function(resource) { %>
+        <div class="card resource-card reveal" data-type="<%= resource.type %>" data-title="<%= resource.title.toLowerCase() %>" id="resource-<%= resource.id %>">
+          <div class="resource-type <%= resource.type %>">
+            <i class="fa-solid <%= resource.type === 'article' ? 'fa-newspaper' : resource.type === 'video' ? 'fa-play' : resource.type === 'poster' ? 'fa-image' : resource.type === 'scheme' ? 'fa-landmark' : 'fa-hand-fist' %>"></i>
+            <%= resource.type === 'self-defense' ? 'Self-Defense' : resource.type %>
+          </div>
+          <h4><%= resource.title %></h4>
+          <p><%= resource.description %></p>
+          <div class="resource-tags">
+            <% resource.tags.forEach(function(tag) { %>
+            <span>#<%= tag %></span>
+            <% }); %>
+          </div>
+          <div class="resource-meta">
+            <span class="resource-date"><i class="fa-regular fa-calendar"></i> <%= new Date(resource.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) %></span>
+            <a href="<%= resource.link %>" class="btn btn-sm btn-outline" target="_blank" rel="noopener" id="link-resource-<%= resource.id %>">
+              View <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+
+      <!-- No Results -->
+      <div class="no-results" id="no-results" style="display: none;">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <p>No resources found matching your search.</p>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/sos-button') %>
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/resources.js"></script>
+</body>
+</html>

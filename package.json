@@ -1,0 +1,17 @@
+{
+  "name": "women-safety-app",
+  "version": "1.0.0",
+  "description": "A comprehensive women safety web application providing emergency contacts, legal rights, help centers, safety tips and awareness resources.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["women-safety", "emergency", "legal-rights", "help-centers"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0",
+    "ejs": "^3.1.10"
+  }
+}

@@ -1,0 +1,320 @@
+[
+  {
+    "id": "home-safety",
+    "title": "Home Safety",
+    "icon": "fa-house-chimney",
+    "color": "#8B5CF6",
+    "description": "Essential tips to stay safe at home, whether you live alone or with family.",
+    "tips": [
+      {
+        "title": "Secure Entry Points",
+        "description": "Install quality deadbolt locks on all doors. Use peepholes and door chains before opening to strangers.",
+        "icon": "fa-lock"
+      },
+      {
+        "title": "Emergency Numbers on Speed Dial",
+        "description": "Save 112, 181, and your local police station number on speed dial. Teach all family members how to use them.",
+        "icon": "fa-phone"
+      },
+      {
+        "title": "Know Your Neighbors",
+        "description": "Build a trusted network with neighbors. Share emergency contacts and establish a signal system for help.",
+        "icon": "fa-people-roof"
+      },
+      {
+        "title": "Security Systems",
+        "description": "Install CCTV cameras, motion sensor lights, and alarm systems. Even dummy cameras deter intruders.",
+        "icon": "fa-video"
+      },
+      {
+        "title": "Don't Share Your Routine",
+        "description": "Avoid sharing your daily routine, travel plans, or when you're home alone on social media.",
+        "icon": "fa-clock"
+      },
+      {
+        "title": "Keep Exits Clear",
+        "description": "Ensure all emergency exits are unblocked. Have a fire escape plan and practice it regularly.",
+        "icon": "fa-door-open"
+      }
+    ],
+    "dos": [
+      "Keep doors and windows locked, especially at night",
+      "Install a security system and keep it active",
+      "Keep emergency numbers easily accessible",
+      "Inform a trusted person if you hear suspicious activity",
+      "Keep your phone charged at all times"
+    ],
+    "donts": [
+      "Don't open the door to strangers without verification",
+      "Don't share your home address casually on social media",
+      "Don't leave spare keys under doormats or pots",
+      "Don't ignore broken locks or security equipment",
+      "Don't tell strangers you are home alone"
+    ]
+  },
+  {
+    "id": "travel-safety",
+    "title": "Travel Safety",
+    "icon": "fa-route",
+    "color": "#EC4899",
+    "description": "Stay alert and protected while traveling alone or in unfamiliar places.",
+    "tips": [
+      {
+        "title": "Share Live Location",
+        "description": "Always share your live location with a trusted person when traveling. Use WhatsApp or Google Maps sharing.",
+        "icon": "fa-location-dot"
+      },
+      {
+        "title": "Pre-Book Transportation",
+        "description": "Use verified cab services and always share the trip details with someone. Verify driver details before getting in.",
+        "icon": "fa-taxi"
+      },
+      {
+        "title": "Stay in Well-Lit Areas",
+        "description": "Avoid dark alleys and secluded areas, especially at night. Stick to well-lit, populated routes.",
+        "icon": "fa-lightbulb"
+      },
+      {
+        "title": "Keep Valuables Hidden",
+        "description": "Don't display expensive jewelry, electronics, or cash. Use crossbody bags worn in front.",
+        "icon": "fa-suitcase"
+      },
+      {
+        "title": "Trust Your Instincts",
+        "description": "If something feels wrong, leave the situation immediately. Your safety is more important than politeness.",
+        "icon": "fa-brain"
+      },
+      {
+        "title": "Learn Basic Self-Defense",
+        "description": "Knowing basic self-defense moves can give you crucial seconds to escape a dangerous situation.",
+        "icon": "fa-hand-fist"
+      }
+    ],
+    "dos": [
+      "Share your itinerary with family or friends",
+      "Keep your phone fully charged with a power bank",
+      "Carry a personal safety alarm or pepper spray (where legal)",
+      "Research your destination before traveling",
+      "Keep copies of important documents separately"
+    ],
+    "donts": [
+      "Don't accept food or drinks from strangers",
+      "Don't travel to unfamiliar places alone at night",
+      "Don't share too many travel details on social media in real-time",
+      "Don't leave your bags unattended",
+      "Don't wear headphones in both ears while walking alone"
+    ]
+  },
+  {
+    "id": "online-safety",
+    "title": "Online Safety",
+    "icon": "fa-shield-halved",
+    "color": "#3B82F6",
+    "description": "Protect yourself from cyber threats, online harassment, and privacy violations.",
+    "tips": [
+      {
+        "title": "Strong Passwords",
+        "description": "Use unique, complex passwords for each account. Enable two-factor authentication wherever possible.",
+        "icon": "fa-key"
+      },
+      {
+        "title": "Privacy Settings",
+        "description": "Review privacy settings on all social media. Limit who can see your posts, photos, and personal info.",
+        "icon": "fa-user-lock"
+      },
+      {
+        "title": "Think Before Sharing",
+        "description": "Never share personal photos, address, financial info, or intimate content online — it can be misused.",
+        "icon": "fa-image"
+      },
+      {
+        "title": "Beware of Catfishing",
+        "description": "Verify identities of online connections. Video call before meeting anyone you've met online.",
+        "icon": "fa-mask"
+      },
+      {
+        "title": "Report & Block",
+        "description": "Don't engage with trolls or harassers. Block them immediately and report to the platform.",
+        "icon": "fa-ban"
+      },
+      {
+        "title": "Secure Your Devices",
+        "description": "Keep your devices locked with biometrics/PIN. Install antivirus software and keep it updated.",
+        "icon": "fa-mobile-screen-button"
+      }
+    ],
+    "dos": [
+      "Enable two-factor authentication on all accounts",
+      "Regularly update your passwords",
+      "Report cyber bullying and harassment",
+      "Use VPN on public Wi-Fi",
+      "Keep apps and software updated"
+    ],
+    "donts": [
+      "Don't click on suspicious links or attachments",
+      "Don't share OTPs or passwords with anyone",
+      "Don't accept friend requests from strangers",
+      "Don't use the same password across multiple sites",
+      "Don't share your live location publicly"
+    ]
+  },
+  {
+    "id": "public-transport",
+    "title": "Public Transport Safety",
+    "icon": "fa-bus",
+    "color": "#10B981",
+    "description": "Tips for staying safe on buses, metros, trains, and other public transportation.",
+    "tips": [
+      {
+        "title": "Use Women's Compartments",
+        "description": "Use women-reserved seating or compartments available in metros, buses, and trains.",
+        "icon": "fa-person-dress"
+      },
+      {
+        "title": "Stay Alert",
+        "description": "Be aware of your surroundings. Avoid using your phone with headphones in secluded areas.",
+        "icon": "fa-eye"
+      },
+      {
+        "title": "Wait in Well-Lit Areas",
+        "description": "Stand in well-lit, populated areas while waiting for transport, especially at night.",
+        "icon": "fa-lightbulb"
+      },
+      {
+        "title": "Note Vehicle Details",
+        "description": "For autos and cabs, note the vehicle number and share it with someone before getting in.",
+        "icon": "fa-hashtag"
+      },
+      {
+        "title": "Sit Near the Driver",
+        "description": "In buses, sit near the driver or conductor. In trains, choose populated compartments.",
+        "icon": "fa-chair"
+      },
+      {
+        "title": "Use Safety Apps",
+        "description": "Install safety apps like Himmat Plus (Delhi Police) that have SOS features and GPS tracking.",
+        "icon": "fa-mobile-retro"
+      }
+    ],
+    "dos": [
+      "Stand near other women or families",
+      "Keep your bags in front of you",
+      "Be vocal if someone behaves inappropriately",
+      "Know the route and stops of your transport",
+      "Use railway helpline 182 for issues on trains"
+    ],
+    "donts": [
+      "Don't board an empty bus or auto alone late at night",
+      "Don't fall asleep on public transport",
+      "Don't ignore inappropriate behavior — report it",
+      "Don't share your destination with co-passengers",
+      "Don't keep valuables in easily accessible pockets"
+    ]
+  },
+  {
+    "id": "college-safety",
+    "title": "College Safety",
+    "icon": "fa-graduation-cap",
+    "color": "#F59E0B",
+    "description": "Stay safe on campus — tips covering ragging, harassment, and general college security.",
+    "tips": [
+      {
+        "title": "Know the ICC",
+        "description": "Every college must have an Internal Complaints Committee (ICC) under the POSH Act. Know its members and how to file a complaint.",
+        "icon": "fa-building-columns"
+      },
+      {
+        "title": "Anti-Ragging Helpline",
+        "description": "Call the UGC Anti-Ragging Helpline 1800-180-5522 to report any ragging incident. It's toll-free and confidential.",
+        "icon": "fa-phone-flip"
+      },
+      {
+        "title": "Buddy System",
+        "description": "Walk with friends, especially at night. Establish a buddy system for late classes, labs, and library visits.",
+        "icon": "fa-user-group"
+      },
+      {
+        "title": "Know Campus Security",
+        "description": "Save campus security numbers. Know the locations of emergency call points and security offices.",
+        "icon": "fa-walkie-talkie"
+      },
+      {
+        "title": "Trust Your Professors",
+        "description": "If facing harassment from a peer or faculty, approach a trusted professor, the women's cell, or the Dean.",
+        "icon": "fa-chalkboard-user"
+      },
+      {
+        "title": "Document Everything",
+        "description": "Keep records of any harassment — messages, photos, witness names. This is crucial for any complaint.",
+        "icon": "fa-file-lines"
+      }
+    ],
+    "dos": [
+      "Report any form of ragging immediately",
+      "Attend orientation sessions on safety policies",
+      "Keep emergency contacts saved on your phone",
+      "Use campus escort services when available",
+      "Know your rights as a student"
+    ],
+    "donts": [
+      "Don't tolerate bullying or harassment silently",
+      "Don't meet strangers alone on campus at odd hours",
+      "Don't share your hostel room keys with others",
+      "Don't ignore suspicious activities on campus",
+      "Don't hesitate to escalate issues to administration"
+    ]
+  },
+  {
+    "id": "workplace-safety",
+    "title": "Workplace Safety",
+    "icon": "fa-briefcase",
+    "color": "#EF4444",
+    "description": "Know your rights and stay protected in your professional environment.",
+    "tips": [
+      {
+        "title": "Know the POSH Act",
+        "description": "Familiarize yourself with the Sexual Harassment of Women at Workplace Act. Every organization must have an ICC.",
+        "icon": "fa-gavel"
+      },
+      {
+        "title": "Set Boundaries",
+        "description": "Clearly communicate your boundaries. Inappropriate comments, jokes, or touching are all forms of harassment.",
+        "icon": "fa-hand"
+      },
+      {
+        "title": "Document Incidents",
+        "description": "Maintain a personal log of any inappropriate behavior — date, time, what was said/done, witnesses present.",
+        "icon": "fa-pen-to-square"
+      },
+      {
+        "title": "Know HR Policies",
+        "description": "Read your organization's anti-harassment policy. Know the complaint process and timeline.",
+        "icon": "fa-file-shield"
+      },
+      {
+        "title": "Build Support Network",
+        "description": "Connect with colleagues, mentors, and employee resource groups. A support network makes reporting easier.",
+        "icon": "fa-users"
+      },
+      {
+        "title": "Late Working Safety",
+        "description": "If working late, ensure transport is arranged. Many companies provide cab services for women working beyond 8 PM.",
+        "icon": "fa-moon"
+      }
+    ],
+    "dos": [
+      "Keep written records of all incidents",
+      "Report harassment to ICC within 3 months",
+      "Seek support from trusted colleagues",
+      "Know your organization's safety policies",
+      "Use official channels for complaints"
+    ],
+    "donts": [
+      "Don't ignore workplace harassment",
+      "Don't assume HR will find out on its own",
+      "Don't feel guilty about reporting",
+      "Don't share sensitive complaint details on social media",
+      "Don't resign without exploring legal options first"
+    ]
+  }
+]

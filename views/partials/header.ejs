@@ -1,0 +1,26 @@
+<!-- ═══ SafeHer Navbar ═══ -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <a href="/" class="nav-brand">
+      <div class="brand-icon">
+        <i class="fa-solid fa-shield-heart"></i>
+      </div>
+      <span>SafeHer</span>
+    </a>
+
+    <div class="nav-links" id="nav-links">
+      <a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a>
+      <a href="/contacts" class="<%= page === 'contacts' ? 'active' : '' %>">Emergency</a>
+      <a href="/help-centers" class="<%= page === 'help-centers' ? 'active' : '' %>">Help Centers</a>
+      <a href="/legal-rights" class="<%= page === 'legal-rights' ? 'active' : '' %>">Legal Rights</a>
+      <a href="/safety-tips" class="<%= page === 'safety-tips' ? 'active' : '' %>">Safety Tips</a>
+      <a href="/resources" class="<%= page === 'resources' ? 'active' : '' %>">Resources</a>
+    </div>
+
+    <div class="nav-toggle" id="nav-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>

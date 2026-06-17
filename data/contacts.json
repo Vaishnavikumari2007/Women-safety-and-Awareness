@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "name": "Police",
+    "number": "100",
+    "description": "For any crime-related emergency, dial 100 for immediate police assistance anywhere in India.",
+    "icon": "fa-shield-halved",
+    "category": "police"
+  },
+  {
+    "id": 2,
+    "name": "Women Helpline",
+    "number": "181",
+    "description": "24/7 dedicated helpline for women in distress. Provides counseling, rescue, and referral services.",
+    "icon": "fa-phone-volume",
+    "category": "helpline"
+  },
+  {
+    "id": 3,
+    "name": "Women Helpline (Domestic Abuse)",
+    "number": "1091",
+    "description": "Specialized helpline for women facing domestic violence and abuse. Confidential support available.",
+    "icon": "fa-house-chimney-crack",
+    "category": "helpline"
+  },
+  {
+    "id": 4,
+    "name": "National Commission for Women",
+    "number": "7827-170-170",
+    "description": "NCW helpline for filing complaints related to women's rights violations and seeking legal assistance.",
+    "icon": "fa-landmark",
+    "category": "helpline"
+  },
+  {
+    "id": 5,
+    "name": "Ambulance",
+    "number": "102",
+    "description": "Free ambulance service available across India for medical emergencies. Also reachable at 108.",
+    "icon": "fa-truck-medical",
+    "category": "medical"
+  },
+  {
+    "id": 6,
+    "name": "Emergency Response (ERSS)",
+    "number": "112",
+    "description": "Single unified emergency number for Police, Fire, and Ambulance services. Works pan-India.",
+    "icon": "fa-bell",
+    "category": "police"
+  },
+  {
+    "id": 7,
+    "name": "Cyber Crime Helpline",
+    "number": "1930",
+    "description": "Report cyber crimes including online harassment, fraud, and identity theft. 24/7 support.",
+    "icon": "fa-laptop-code",
+    "category": "cyber"
+  },
+  {
+    "id": 8,
+    "name": "Child Helpline (Childline)",
+    "number": "1098",
+    "description": "24-hour toll-free helpline for children in need of care and protection.",
+    "icon": "fa-children",
+    "category": "child"
+  },
+  {
+    "id": 9,
+    "name": "Disaster Management (NDMA)",
+    "number": "1078",
+    "description": "National Disaster Management Authority helpline for disaster-related emergencies.",
+    "icon": "fa-house-tsunami",
+    "category": "disaster"
+  },
+  {
+    "id": 10,
+    "name": "Fire Brigade",
+    "number": "101",
+    "description": "Fire emergency services for fire outbreaks and rescue operations.",
+    "icon": "fa-fire-extinguisher",
+    "category": "disaster"
+  },
+  {
+    "id": 11,
+    "name": "Senior Citizen Helpline",
+    "number": "14567",
+    "description": "Helpline for senior citizens facing abuse, neglect, or in need of assistance.",
+    "icon": "fa-person-cane",
+    "category": "helpline"
+  },
+  {
+    "id": 12,
+    "name": "Railway Police (RPF)",
+    "number": "182",
+    "description": "Railway Protection Force helpline for safety issues during train travel.",
+    "icon": "fa-train",
+    "category": "police"
+  },
+  {
+    "id": 13,
+    "name": "National Human Rights Commission",
+    "number": "14433",
+    "description": "NHRC helpline for reporting human rights violations.",
+    "icon": "fa-scale-balanced",
+    "category": "helpline"
+  },
+  {
+    "id": 14,
+    "name": "Road Accident Emergency",
+    "number": "1073",
+    "description": "Highway accident and road emergency helpline for immediate response.",
+    "icon": "fa-car-burst",
+    "category": "disaster"
+  }
+]

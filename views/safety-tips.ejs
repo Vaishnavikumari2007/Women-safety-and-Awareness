@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practical safety tips for women — Home Safety, Travel Safety, Online Safety, Public Transport, College Safety, and Workplace Safety.">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1><i class="fa-solid fa-lightbulb" style="color: var(--accent);"></i> Safety Tips</h1>
+      <p>Practical and actionable safety tips to keep you protected in every situation.</p>
+    </div>
+  </section>
+
+  <!-- Safety Tips Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Category Tabs -->
+      <div class="filter-tabs reveal" id="tips-filters">
+        <% tips.forEach(function(category, index) { %>
+        <button class="filter-tab <%= index === 0 ? 'active' : '' %>" data-target="<%= category.id %>" id="tab-<%= category.id %>">
+          <i class="fa-solid <%= category.icon %>"></i> <%= category.title %>
+        </button>
+        <% }); %>
+      </div>
+
+      <!-- Tips Content -->
+      <div id="tips-content">
+        <% tips.forEach(function(category, index) { %>
+        <div class="tips-section" id="tips-<%= category.id %>" style="display: <%= index === 0 ? 'block' : 'none' %>;">
+
+          <!-- Category Description -->
+          <div class="section-header" style="margin-bottom: var(--space-2xl);">
+            <h3 style="color: <%= category.color %>;">
+              <i class="fa-solid <%= category.icon %>"></i> <%= category.title %>
+            </h3>
+            <p><%= category.description %></p>
+          </div>
+
+          <!-- Tips Grid -->
+          <div class="grid grid-3">
+            <% category.tips.forEach(function(tip) { %>
+            <div class="card tip-card reveal">
+              <div class="tip-icon" style="background: <%= category.color %>15; color: <%= category.color %>;">
+                <i class="fa-solid <%= tip.icon %>"></i>
+              </div>
+              <h4><%= tip.title %></h4>
+              <p><%= tip.description %></p>
+            </div>
+            <% }); %>
+          </div>
+
+          <!-- Do's and Don'ts -->
+          <div class="dos-donts">
+            <div class="card dos-card reveal">
+              <h4><i class="fa-solid fa-circle-check"></i> Do's</h4>
+              <ul class="dos-list">
+                <% category.dos.forEach(function(d) { %>
+                <li><i class="fa-solid fa-check"></i> <%= d %></li>
+                <% }); %>
+              </ul>
+            </div>
+            <div class="card donts-card reveal">
+              <h4><i class="fa-solid fa-circle-xmark"></i> Don'ts</h4>
+              <ul class="donts-list">
+                <% category.donts.forEach(function(d) { %>
+                <li><i class="fa-solid fa-xmark"></i> <%= d %></li>
+                <% }); %>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/sos-button') %>
+  <%- include('partials/footer') %>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/safety-tips.js"></script>
+</body>
+</html>

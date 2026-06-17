@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find nearby police stations, hospitals, women help centers, NGOs, and One Stop Centres on an interactive map.">
+  <title><%= title %></title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1><i class="fa-solid fa-location-dot" style="color: var(--accent);"></i> Nearby Help Centers</h1>
+      <p>Find police stations, hospitals, women help centers, NGOs, and One Stop Centres near you.</p>
+    </div>
+  </section>
+
+  <!-- Map & Centers Section -->
+  <section class="section">
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal" id="center-filters">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="police"><i class="fa-solid fa-shield-halved"></i> Police</button>
+        <button class="filter-tab" data-filter="hospital"><i class="fa-solid fa-hospital"></i> Hospital</button>
+        <button class="filter-tab" data-filter="women-help"><i class="fa-solid fa-hand-holding-heart"></i> Women Help</button>
+        <button class="filter-tab" data-filter="ngo"><i class="fa-solid fa-people-group"></i> NGOs</button>
+        <button class="filter-tab" data-filter="one-stop"><i class="fa-solid fa-building"></i> One Stop</button>
+      </div>
+
+      <!-- Map -->
+      <div class="map-container reveal">
+        <div id="map"></div>
+      </div>
+
+      <!-- Centers Grid -->
+      <div class="grid grid-3" id="centers-grid">
+        <% centers.forEach(function(center) { %>
+        <div class="card center-card reveal" data-type="<%= center.type %>" data-id="<%= center.id %>" id="center-<%= center.id %>">
+          <div class="center-type <%= center.type %>">
+            <i class="fa-solid <%= center.type === 'police' ? 'fa-shield-halved' : center.type === 'hospital' ? 'fa-hospital' : center.type === 'ngo' ? 'fa-people-group' : center.type === 'women-help' ? 'fa-hand-holding-heart' : 'fa-building' %>"></i>
+            <%= center.type.replace('-', ' ') %>
+          </div>
+          <h4><%= center.name %></h4>
+          <div class="center-detail">
+            <i class="fa-solid fa-location-dot"></i>
+            <span><%= center.address %></span>
+          </div>
+          <div class="center-detail">
+            <i class="fa-solid fa-phone"></i>
+            <span><%= center.phone %></span>
+          </div>
+          <div class="center-detail">
+            <i class="fa-regular fa-clock"></i>
+            <span><%= center.hours %></span>
+          </div>
+          <div class="center-actions">
+            <a href="tel:<%= center.phone %>" class="btn btn-sm btn-primary" id="call-center-<%= center.id %>">
+              <i class="fa-solid fa-phone"></i> Call
+            </a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=<%= center.lat %>,<%= center.lng %>" target="_blank" class="btn btn-sm btn-outline" id="nav-center-<%= center.id %>">
+              <i class="fa-solid fa-diamond-turn-right"></i> Navigate
+            </a>
+          </div>
+        </div>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/sos-button') %>
+  <%- include('partials/footer') %>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/js/main.js"></script>
+  <script>
+    // Pass centers data to JS
+    window.centersData = <%- JSON.stringify(centers).replace(/</g, '\\u003c') %>;
+  </script>
+  <script src="/js/help-centers.js"></script>
+</body>
+</html>

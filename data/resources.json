@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding the POSH Act: A Complete Guide",
+    "description": "Everything you need to know about the Sexual Harassment of Women at Workplace Act, 2013 — your rights, how to file complaints, and what employers must do.",
+    "type": "article",
+    "tags": ["workplace", "legal", "harassment"],
+    "link": "https://wcd.nic.in/act/sexual-harassment-women-workplace-prevention-prohibition-and-redressal-act-2013",
+    "date": "2025-12-15"
+  },
+  {
+    "id": 2,
+    "title": "Self-Defense Basics Every Woman Should Know",
+    "description": "Learn essential self-defense techniques including situational awareness, striking vulnerable points, and escaping common grabs and holds.",
+    "type": "self-defense",
+    "tags": ["self-defense", "safety", "physical"],
+    "link": "#",
+    "date": "2025-11-20"
+  },
+  {
+    "id": 3,
+    "title": "Beti Bachao Beti Padhao Scheme",
+    "description": "Government scheme addressing the declining Child Sex Ratio and promoting education for girls. Learn about benefits, eligibility, and how to apply.",
+    "type": "scheme",
+    "tags": ["government", "education", "girls"],
+    "link": "https://wcd.nic.in/bbbp-schemes",
+    "date": "2025-10-10"
+  },
+  {
+    "id": 4,
+    "title": "Digital Safety: Protecting Yourself Online",
+    "description": "A comprehensive guide to online safety — from securing social media accounts to handling cyberbullying and reporting cyber crimes.",
+    "type": "article",
+    "tags": ["cyber", "online", "privacy"],
+    "link": "#",
+    "date": "2025-09-25"
+  },
+  {
+    "id": 5,
+    "title": "One Stop Centre Scheme (Sakhi)",
+    "description": "Government initiative providing integrated support to women affected by violence — medical, legal, psychological, and shelter services under one roof.",
+    "type": "scheme",
+    "tags": ["government", "support", "violence"],
+    "link": "https://wcd.nic.in/schemes/one-stop-centre-scheme-1",
+    "date": "2025-08-18"
+  },
+  {
+    "id": 6,
+    "title": "Know Your Rights: Domestic Violence Act Explained",
+    "description": "Video explainer breaking down the Protection of Women from Domestic Violence Act, 2005 in simple language with real case examples.",
+    "type": "video",
+    "tags": ["legal", "domestic-violence", "rights"],
+    "link": "#",
+    "date": "2025-07-30"
+  },
+  {
+    "id": 7,
+    "title": "Travel Safety Tips for Solo Women Travelers",
+    "description": "Expert advice on planning safe solo trips — from choosing accommodations to navigating unfamiliar cities and handling emergencies abroad.",
+    "type": "article",
+    "tags": ["travel", "solo", "safety"],
+    "link": "#",
+    "date": "2025-07-15"
+  },
+  {
+    "id": 8,
+    "title": "Ujjwala Scheme — Anti-Trafficking Initiative",
+    "description": "Comprehensive scheme for prevention of trafficking, rescue, rehabilitation, and re-integration of victims of trafficking and commercial sexual exploitation.",
+    "type": "scheme",
+    "tags": ["government", "trafficking", "rehabilitation"],
+    "link": "https://wcd.nic.in/schemes/ujjawala-comprehensive-scheme-prevention-trafficking-and-rescue-rehabilitation",
+    "date": "2025-06-20"
+  },
+  {
+    "id": 9,
+    "title": "Campus Safety: A Guide for College Women",
+    "description": "From anti-ragging laws to ICC procedures — everything college women need to know about staying safe and asserting their rights on campus.",
+    "type": "article",
+    "tags": ["college", "campus", "ragging"],
+    "link": "#",
+    "date": "2025-05-28"
+  },
+  {
+    "id": 10,
+    "title": "Women's Safety Awareness Poster Collection",
+    "description": "Downloadable awareness posters covering topics like domestic violence, cyber safety, workplace harassment, and emergency helplines.",
+    "type": "poster",
+    "tags": ["awareness", "poster", "downloadable"],
+    "link": "#",
+    "date": "2025-05-10"
+  },
+  {
+    "id": 11,
+    "title": "Mahila Shakti Kendra Scheme",
+    "description": "Scheme to empower rural women through community participation, awareness on government schemes, and skill development training.",
+    "type": "scheme",
+    "tags": ["government", "rural", "empowerment"],
+    "link": "https://wcd.nic.in/schemes/mahila-shakti-kendra",
+    "date": "2025-04-22"
+  },
+  {
+    "id": 12,
+    "title": "Krav Maga Self-Defense for Women",
+    "description": "Video tutorial series teaching practical Krav Maga techniques designed specifically for women — escape holds, counter strikes, and defense against weapons.",
+    "type": "self-defense",
+    "tags": ["self-defense", "krav-maga", "video"],
+    "link": "#",
+    "date": "2025-03-15"
+  },
+  {
+    "id": 13,
+    "title": "How to Use the She-Box Portal for Complaints",
+    "description": "Step-by-step guide to using the government's SHe-Box (Sexual Harassment electronic Box) portal to file workplace harassment complaints online.",
+    "type": "article",
+    "tags": ["workplace", "complaint", "digital"],
+    "link": "https://shebox.nic.in/",
+    "date": "2025-02-28"
+  },
+  {
+    "id": 14,
+    "title": "Property Rights Awareness Video Series",
+    "description": "Educational video series explaining women's property rights under Hindu, Muslim, Christian, and secular law with expert legal commentary.",
+    "type": "video",
+    "tags": ["property", "legal", "rights"],
+    "link": "#",
+    "date": "2025-02-10"
+  },
+  {
+    "id": 15,
+    "title": "Working Women Hostel Scheme",
+    "description": "Government scheme providing safe and affordable hostel accommodation for working women in cities, with day care facilities for children.",
+    "type": "scheme",
+    "tags": ["government", "hostel", "working-women"],
+    "link": "https://wcd.nic.in/schemes/working-women-hostel",
+    "date": "2025-01-18"
+  }
+]

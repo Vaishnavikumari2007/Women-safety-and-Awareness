@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Central Police Station",
+    "type": "police",
+    "address": "Parliament Street, Connaught Place, New Delhi, 110001",
+    "phone": "011-23742526",
+    "lat": 28.6236,
+    "lng": 77.2137,
+    "hours": "24/7"
+  },
+  {
+    "id": 2,
+    "name": "Safdarjung Hospital",
+    "type": "hospital",
+    "address": "Ansari Nagar East, New Delhi, 110029",
+    "phone": "011-26707437",
+    "lat": 28.5680,
+    "lng": 77.2069,
+    "hours": "24/7"
+  },
+  {
+    "id": 3,
+    "name": "Delhi Commission for Women",
+    "type": "women-help",
+    "address": "C-Block, Vikas Bhawan, New Delhi, 110002",
+    "phone": "011-23379150",
+    "lat": 28.6328,
+    "lng": 77.2200,
+    "hours": "Mon-Sat: 9AM - 6PM"
+  },
+  {
+    "id": 4,
+    "name": "Jagori Women's Resource Centre",
+    "type": "ngo",
+    "address": "B-114, Shivalik, Malviya Nagar, New Delhi, 110017",
+    "phone": "011-26691219",
+    "lat": 28.5330,
+    "lng": 77.2071,
+    "hours": "Mon-Fri: 9:30AM - 5:30PM"
+  },
+  {
+    "id": 5,
+    "name": "One Stop Centre – Dwarka",
+    "type": "one-stop",
+    "address": "Sector 9, Dwarka, New Delhi, 110077",
+    "phone": "011-25083460",
+    "lat": 28.5832,
+    "lng": 77.0699,
+    "hours": "24/7"
+  },
+  {
+    "id": 6,
+    "name": "AIIMS Hospital",
+    "type": "hospital",
+    "address": "Sri Aurobindo Marg, Ansari Nagar, New Delhi, 110029",
+    "phone": "011-26588500",
+    "lat": 28.5672,
+    "lng": 77.2100,
+    "hours": "24/7"
+  },
+  {
+    "id": 7,
+    "name": "Mahila Thana (Women Police Station)",
+    "type": "police",
+    "address": "Nanakpura, Moti Bagh, New Delhi, 110021",
+    "phone": "011-24101054",
+    "lat": 28.5790,
+    "lng": 77.1872,
+    "hours": "24/7"
+  },
+  {
+    "id": 8,
+    "name": "Shakti Shalini",
+    "type": "ngo",
+    "address": "Kalkaji, New Delhi, 110019",
+    "phone": "011-24373736",
+    "lat": 28.5355,
+    "lng": 77.2588,
+    "hours": "Mon-Sat: 10AM - 5PM"
+  },
+  {
+    "id": 9,
+    "name": "One Stop Centre – Lajpat Nagar",
+    "type": "one-stop",
+    "address": "Lajpat Nagar-II, New Delhi, 110024",
+    "phone": "011-29815668",
+    "lat": 28.5700,
+    "lng": 77.2400,
+    "hours": "24/7"
+  },
+  {
+    "id": 10,
+    "name": "Lok Nayak Hospital",
+    "type": "hospital",
+    "address": "Jawaharlal Nehru Marg, New Delhi, 110002",
+    "phone": "011-23232400",
+    "lat": 28.6362,
+    "lng": 77.2389,
+    "hours": "24/7"
+  },
+  {
+    "id": 11,
+    "name": "Action India",
+    "type": "ngo",
+    "address": "A-4, Sarita Vihar, New Delhi, 110076",
+    "phone": "011-26946467",
+    "lat": 28.5302,
+    "lng": 77.2868,
+    "hours": "Mon-Fri: 9AM - 5PM"
+  },
+  {
+    "id": 12,
+    "name": "Hauz Khas Police Station",
+    "type": "police",
+    "address": "Aurobindo Marg, Hauz Khas, New Delhi, 110016",
+    "phone": "011-26852242",
+    "lat": 28.5494,
+    "lng": 77.2001,
+    "hours": "24/7"
+  }
+]

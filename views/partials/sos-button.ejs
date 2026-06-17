@@ -1,0 +1,61 @@
+<!-- ═══ Floating SOS Button + Emergency Modal ═══ -->
+<div class="sos-float">
+  <button class="sos-btn" id="sos-trigger" aria-label="Emergency SOS">
+    SOS
+  </button>
+</div>
+
+<!-- SOS Modal -->
+<div class="modal-overlay" id="sos-modal">
+  <div class="modal">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-triangle-exclamation"></i> Emergency Help</h3>
+      <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <p style="color: var(--text-muted); font-size: var(--fs-sm); margin-bottom: var(--space-lg);">
+      Tap the call button to connect instantly. Your safety is the priority.
+    </p>
+    <div class="emergency-list">
+      <div class="emergency-item">
+        <div class="em-icon"><i class="fa-solid fa-bell"></i></div>
+        <div class="em-info">
+          <h5>Emergency (ERSS)</h5>
+          <span>112</span>
+        </div>
+        <a href="tel:112" class="em-call" aria-label="Call 112"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="emergency-item">
+        <div class="em-icon"><i class="fa-solid fa-phone-volume"></i></div>
+        <div class="em-info">
+          <h5>Women Helpline</h5>
+          <span>181</span>
+        </div>
+        <a href="tel:181" class="em-call" aria-label="Call 181"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="emergency-item">
+        <div class="em-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <div class="em-info">
+          <h5>Police</h5>
+          <span>100</span>
+        </div>
+        <a href="tel:100" class="em-call" aria-label="Call 100"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="emergency-item">
+        <div class="em-icon"><i class="fa-solid fa-truck-medical"></i></div>
+        <div class="em-info">
+          <h5>Ambulance</h5>
+          <span>102</span>
+        </div>
+        <a href="tel:102" class="em-call" aria-label="Call 102"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <div class="emergency-item">
+        <div class="em-icon"><i class="fa-solid fa-house-chimney-crack"></i></div>
+        <div class="em-info">
+          <h5>Domestic Violence</h5>
+          <span>1091</span>
+        </div>
+        <a href="tel:1091" class="em-call" aria-label="Call 1091"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
